@@ -1,5 +1,9 @@
 ## NanoLimbo
 
+> DropMC fork of [Nan1t/NanoLimbo](https://github.com/Nan1t/NanoLimbo), modified to support
+> Minecraft 26.4 and 26.4.1 before upstream does; the changes are in this repository's git
+> history. Like the original, it is licensed under the GNU GPL v3 (see `LICENSE`).
+
 This is a lightweight Minecraft limbo server, written in Java with Netty.
 The main goal of this project is maximum simplicity with a minimum number of sent and processed packets.
 The limbo is empty; there is no ability to set a schematic building since this is not necessary.
